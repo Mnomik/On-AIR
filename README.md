@@ -14,7 +14,7 @@ Interactive Camelot wheel for harmonic mixing, DJ set preparation and live perfo
 
 **v1.2.0-beta · Windows · GPL-3.0-or-later**
 
-[Download Windows installer](https://github.com/Mnomik/Harmonic-Flow/releases/download/v1.2.0-beta/HarmonicFlow_1.2_Beta_Setup.exe) · [Release notes](https://github.com/Mnomik/Harmonic-Flow/releases/tag/v1.2.0-beta) · [Source code](https://github.com/Mnomik/Harmonic-Flow)
+[Download Windows installer](https://github.com/Mnomik/Harmonic-Flow/releases/download/v1.2.0-beta/HarmonicFlow_1.2_Beta_Setup.exe) · [Release notes](https://github.com/Mnomik/Harmonic-Flow/releases/tag/v1.2.0-beta) · [Source code](https://github.com/Mnomik/Harmonic-Flow) · [Release history](https://github.com/Mnomik/Harmonic-Flow/blob/main/RELEASES.md)
 
 [![Harmonic Flow screenshot](https://raw.githubusercontent.com/Mnomik/Harmonic-Flow/main/CapturaHarmonic.PNG)](https://github.com/Mnomik/Harmonic-Flow)
 
@@ -24,7 +24,7 @@ Local audio stem separation powered by Demucs. Your tracks are processed on your
 
 **v0.3.1 · Windows · GPL-3.0-or-later**
 
-[Download Windows installer](https://github.com/Mnomik/StemSplit/releases/download/v0.3.1/StemSplit-Setup-0.3.1.exe) · [Release notes](https://github.com/Mnomik/StemSplit/releases/tag/v0.3.1) · [Source code](https://github.com/Mnomik/StemSplit)
+[Download Windows installer](https://github.com/Mnomik/StemSplit/releases/download/v0.3.1/StemSplit-Setup-0.3.1.exe) · [Release notes](https://github.com/Mnomik/StemSplit/releases/tag/v0.3.1) · [Source code](https://github.com/Mnomik/StemSplit) · [Release history](https://github.com/Mnomik/StemSplit/blob/main/RELEASES.md)
 
 [![StemSplit screenshot](https://raw.githubusercontent.com/Mnomik/StemSplit/main/CapturaStemsSpit.PNG)](https://github.com/Mnomik/StemSplit)
 

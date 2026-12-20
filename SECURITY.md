@@ -1,6 +1,10 @@
-# Reporting security issues
+# Security policy
 
-On-AIR is a catalog of Windows applications. For a security concern affecting an application, contact Mnomik privately using the contact address in the StemSplit application footer. Include the project name, version, affected feature and a description of the issue. Please leave private files, credentials and unpublished vulnerability details out of public issues.
+ON AIR is a catalog of Windows applications. For a security concern affecting an application, follow its private reporting policy:
 
-- [StemSplit](https://github.com/Mnomik/StemSplit)
-- [Harmonic Flow](https://github.com/Mnomik/Harmonic-Flow)
+- [Harmonic Flow security policy](https://github.com/Mnomik/Harmonic-Flow/blob/main/SECURITY.md)
+- [StemSplit security policy](https://github.com/Mnomik/StemSplit/blob/main/SECURITY.md)
+
+For concerns about the catalog itself, contact Mnomik privately using the public contact address in the [StemSplit application footer](https://github.com/Mnomik/StemSplit/blob/main/src/renderer/index.html).
+
+Include the project name, relevant version, affected component and a description of the issue. Please do not post unpublished vulnerability details, credentials or private files in public issues.
