@@ -1,8 +1,10 @@
+![ON AIR — Independent music software by Mnomik](assets/on-air-banner.svg)
+
 # ON AIR
 
-**Independent music software by Mnomik**
+Independent Windows software for DJs and music producers. Practical tools, clean interfaces and focused workflows.
 
-Windows applications for DJs and music producers. Practical tools, clean interfaces and focused workflows.
+**Simplicity. Precision. Reliability.**
 
 ## Released apps
 
@@ -26,7 +28,7 @@ Local audio stem separation powered by Demucs. Your tracks are processed on your
 
 [![StemSplit screenshot](https://raw.githubusercontent.com/Mnomik/StemSplit/main/CapturaStemsSpit.PNG)](https://github.com/Mnomik/StemSplit)
 
-## In development
+## Roadmap — in development
 
 | Project | Focus |
 | --- | --- |
@@ -38,9 +40,9 @@ These projects are in development and are not listed as available downloads.
 
 ## About
 
-ON AIR brings together independent software built for real music workflows. The goal is to keep each tool focused, clear and easy to use.
+ON AIR brings together independent software built for real music workflows. Each application is designed around a specific task, with clear controls and an emphasis on simplicity, precision and reliability.
 
-Each application has its own license and release history. For issues and feature suggestions, use the relevant application repository. For security concerns, see [SECURITY.md](SECURITY.md).
+Each application has its own license and release history. For bugs and feature suggestions, use [Harmonic Flow issues](https://github.com/Mnomik/Harmonic-Flow/issues) or [StemSplit issues](https://github.com/Mnomik/StemSplit/issues). For security concerns, see [SECURITY.md](SECURITY.md).
 
 ---
 
