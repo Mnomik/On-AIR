@@ -32,7 +32,7 @@ Local audio stem separation powered by Demucs. Your tracks are processed on your
 
 | Project | Focus |
 | --- | --- |
-| Sound Sampler | Sample extraction, precise loops and chops |
+| [Sound Sampler](https://github.com/Mnomik/Sound-Sampler) | Precision sample and loop extraction for Windows |
 | Sound Serpa | A music production reference and learning tool |
 | Windows Optimizer | Windows optimization for DJs and music creators |
 
